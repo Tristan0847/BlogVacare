@@ -48,5 +48,33 @@
       "partages": 0,
       "media": null
     }
+  },
+  {
+    "id": 55,
+    "titre": "Retombées",
+    "slug": "retombees",
+    "id_dossier": 1,
+    "nom_utilisateur": "RobertC",
+    "id_suppression": 36,
+    "date_creation": "2024-07-16T16:16:19.000000Z",
+    "messages": [],
+    "element_supprime_visible": {
+      "id": 36,
+      "nom_utilisateur": "Vacare",
+      "raison_suppression": "",
+      "date_suppression": "2025-12-31T23:52:47.000000Z",
+      "cache": 0
+    },
+    "premier_message": {
+      "id": 254,
+      "id_blog": 55,
+      "nom_utilisateur": "RobertC",
+      "contenu": "Cher Vacare, \n\nVous devez sans aucun doute connaître \"Carl Boffrand\", l'un des vos détracteurs les plus populaires. Il a malencontreusement disparu il y a quelques jours et beaucoup de personnes sont à sa recherche,  N0Realis sera donc vite impliqué...",
+      "date_publication": "2024-07-16T16:16:19.000000Z",
+      "id_suppression": null,
+      "likes": 0,
+      "partages": 0,
+      "media": null
+    }
   }
 ]

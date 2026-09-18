@@ -16,6 +16,22 @@
     "dateCreation": "2023-11-29T00:00:00.000Z"
   },
   {
+    "slug": "fusillade-fantome",
+    "titre": "La Fusillade Fantôme",
+    "categorie": "Événement",
+    "sousCategorie": "",
+    "tags": [
+      "Forêt",
+      "Fusillade",
+      "Rats",
+      "Bois",
+      "Beirechamps"
+    ],
+    "auteur": "Le Rat",
+    "extrait": " 11 juillet 2024\n\nQuelques jours après l'annonce d'une [tragédie](/article/le-spectre-d-armand) dans la forêt de Beirechamps, alors que celle-ci est évitée de tous, une série de 10 coups de feu à la suite se font entendre dans un périmètre de 1,5 k",
+    "dateCreation": "2024-11-21T00:00:00.000Z"
+  },
+  {
     "slug": "foret-de-beirechamps",
     "titre": "Forêt de Beirechamps",
     "categorie": "Lieu",
@@ -57,22 +73,6 @@
     "auteur": "AntiR",
     "extrait": "\n Présentation\n\nLa Tour d'Aggée, également connue sous le nom de Tour Rouge de Sainte Fernande, est un célèbre lieu de culte de [Sainte Fernande](/article/sainte-fernande).  \nSelon la légende issue du Livre de l'Expansion, Aggée R. Ignavides co",
     "dateCreation": "2002-04-12T00:00:00.000Z"
-  },
-  {
-    "slug": "fusillade-fantome",
-    "titre": "La Fusillade Fantôme",
-    "categorie": "Événement",
-    "sousCategorie": "",
-    "tags": [
-      "Forêt",
-      "Fusillade",
-      "Rats",
-      "Bois",
-      "Beirechamps"
-    ],
-    "auteur": "Le Rat",
-    "extrait": " 11 juillet 2024\n\nQuelques jours après l'annonce d'une [tragédie](/article/le-spectre-d-armand) dans la forêt de Beirechamps, alors que celle-ci est évitée de tous, une série de 10 coups de feu à la suite se font entendre dans un périmètre de 1,5 k",
-    "dateCreation": "2024-11-21T00:00:00.000Z"
   },
   {
     "slug": "dragon-de-la-citadelle-rouge",

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 254,
+    "id_blog": 55,
+    "nom_utilisateur": "RobertC",
+    "contenu": "Cher Vacare, \n\nVous devez sans aucun doute connaître \"Carl Boffrand\", l'un des vos détracteurs les plus populaires. Il a malencontreusement disparu il y a quelques jours et beaucoup de personnes sont à sa recherche,  N0Realis sera donc vite impliqué comme premier suspect.\n\nJe vous envoie simplement ce message pour m'assurer que vous êtes conscient des risques futurs que cela pourrait engendrer.",
+    "date_publication": "2024-07-16T16:16:19.000000Z",
+    "id_suppression": null,
+    "likes": 0,
+    "partages": 0,
+    "media": null,
+    "element_supprime_visible": null
+  },
+  {
+    "id": 255,
+    "id_blog": 55,
+    "nom_utilisateur": "Vacare",
+    "contenu": "J'en suis conscient, tout est sous contrôle.",
+    "date_publication": "2024-07-16T18:47:47.000000Z",
+    "id_suppression": null,
+    "likes": 0,
+    "partages": 0,
+    "media": null,
+    "element_supprime_visible": null
+  }
+]
