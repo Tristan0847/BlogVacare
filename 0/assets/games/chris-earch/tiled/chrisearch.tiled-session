@@ -635,20 +635,20 @@
         },
         "alpha/1Introduction/IntroMap2.tmj": {
             "expandedObjectLayers": [
-                3,
-                5
+                5,
+                3
             ],
-            "scale": 5.5,
+            "scale": 1.5,
             "selectedLayer": 3,
             "viewCenter": {
-                "x": 560,
-                "y": 480
+                "x": 526,
+                "y": 468.66666666666663
             }
         },
         "alpha/1Introduction/IntroMap3.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 0.75,
             "selectedLayer": 2,
@@ -706,8 +706,8 @@
         },
         "alpha/2AlphaPath/1-Depths/0-Entrance.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 4,
             "selectedLayer": 1,
@@ -751,8 +751,8 @@
         },
         "alpha/2AlphaPath/1-Depths/1.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 1,
             "selectedLayer": 0,
@@ -804,8 +804,8 @@
         },
         "alpha/2AlphaPath/1-Depths/3-2.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 1.5,
             "selectedLayer": 2,
@@ -821,14 +821,14 @@
             "scale": 4,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 373.75,
-                "y": 600
+                "x": 320.125,
+                "y": 400.125
             }
         },
         "alpha/2AlphaPath/1-Depths/3-fall.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 11,
             "selectedLayer": 2,
@@ -839,14 +839,14 @@
         },
         "alpha/2AlphaPath/1-Depths/3.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 2,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 393,
-                "y": 196
+                "x": 320.25,
+                "y": 400.25
             }
         },
         "alpha/2AlphaPath/1-Depths/4.tmj": {
@@ -862,14 +862,14 @@
         },
         "alpha/2AlphaPath/1-Depths/5-1.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 1.5,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 323.99999999999994,
-                "y": 544.6666666666666
+                "x": 240.33333333333331,
+                "y": 400.33333333333326
             }
         },
         "alpha/2AlphaPath/1-Depths/5-2.tmj": {
@@ -879,8 +879,8 @@
             "scale": 1.5,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 852.6666666666666,
-                "y": 373.33333333333326
+                "x": 520.3333333333333,
+                "y": 400.33333333333326
             }
         },
         "alpha/2AlphaPath/1-Depths/5-3.tmj": {
@@ -890,14 +890,14 @@
             "scale": 0.75,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 614.6666666666667,
-                "y": 736
+                "x": 560.6666666666666,
+                "y": 400.6666666666667
             }
         },
         "alpha/2AlphaPath/1-Depths/5-4.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 5.5,
             "selectedLayer": 2,
@@ -933,11 +933,11 @@
                 2,
                 4
             ],
-            "scale": 0.75,
+            "scale": 0.33,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 666.6666666666667,
-                "y": 570.6666666666665
+                "x": 54.54545454545473,
+                "y": 457.5757575757575
             }
         },
         "alpha/2AlphaPath/2-Bottom/2.tmj": {
@@ -945,17 +945,17 @@
                 2,
                 3
             ],
-            "scale": 1,
-            "selectedLayer": 0,
+            "scale": 2,
+            "selectedLayer": 1,
             "viewCenter": {
-                "x": 320,
-                "y": 320
+                "x": 338.5,
+                "y": 316.5
             }
         },
         "alpha/2AlphaPath/2-Bottom/3.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 0.75,
             "selectedLayer": 3,
@@ -966,8 +966,8 @@
         },
         "alpha/2AlphaPath/2-Bottom/4.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 0.75,
             "selectedLayer": 2,
@@ -989,8 +989,8 @@
         },
         "alpha/2AlphaPath/3-Abyss/1.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 1,
             "selectedLayer": 3,
@@ -1001,8 +1001,8 @@
         },
         "alpha/2AlphaPath/3-Abyss/2.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 1.5,
             "selectedLayer": 2,
@@ -1055,8 +1055,8 @@
         },
         "alpha/2AlphaPath/3-Abyss/6.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 1.5,
             "selectedLayer": 2,
@@ -1262,14 +1262,14 @@
         },
         "alpha/2AlphaPath/4-Loop/1.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 5.5,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 88.36363636363636,
-                "y": 62
+                "x": 320,
+                "y": 400
             }
         },
         "alpha/2AlphaPath/4-Loop/1.tmj#caves": {
@@ -1282,8 +1282,8 @@
         },
         "alpha/2AlphaPath/4-Loop/2.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 8,
             "selectedLayer": 2,
@@ -1294,8 +1294,8 @@
         },
         "alpha/2AlphaPath/4-Loop/3.tmj": {
             "expandedObjectLayers": [
-                4,
-                3
+                3,
+                4
             ],
             "scale": 1,
             "selectedLayer": 3,
@@ -1704,18 +1704,18 @@
     "project": "chrisearch.tiled-project",
     "property.type": "bool",
     "recentFiles": [
-        "alpha/templates/DepthMainRoom.tmj",
-        "alpha/2AlphaPath/1-Depths/3.tmj",
-        "alpha/2AlphaPath/1-Depths/3-4.tmj",
-        "alpha/2AlphaPath/1-Depths/3-2.tmj",
-        "alpha/2AlphaPath/1-Depths/4.tmj",
-        "alpha/2AlphaPath/1-Depths/5.tmj",
-        "alpha/2AlphaPath/1-Depths/5-1.tmj",
-        "alpha/2AlphaPath/1-Depths/5-2.tmj",
-        "alpha/2AlphaPath/1-Depths/5-3.tmj",
-        "alpha/2AlphaPath/1-Depths/5-4.tmj",
-        "alpha/2AlphaPath/2-Bottom/1.tmj",
-        "alpha/2AlphaPath/2-Bottom/2.tmj"
+        "alpha/2AlphaPath/1-Depths/3-fall.tmj",
+        "alpha/2AlphaPath/4-Loop/3.tmj",
+        "alpha/2AlphaPath/1-Depths/2-1.tmj",
+        "alpha/2AlphaPath/EntreeAlpha.tmj",
+        "alpha/1Introduction/IntroMap3.tmj",
+        "alpha/1Introduction/IntroMap2.tmj",
+        "alpha/2AlphaPath/1-Depths/2.tmj",
+        "alpha/1Introduction/IntroMap4.tmj",
+        "alpha/1Introduction/RosieFight.tmj",
+        "alpha/1Introduction/IntroMap1.tmj",
+        "alpha/1Introduction/IntroMap.tmj",
+        "alpha/templates/DepthMainRoom.tmj"
     ],
     "tileset.lastUsedFilter": "Fichiers de jeu de tuiles Tiled (*.tsx *.xml)",
     "tileset.lastUsedFormat": "tsx",
